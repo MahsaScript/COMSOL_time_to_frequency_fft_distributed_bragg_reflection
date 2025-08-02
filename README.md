@@ -1,2 +1,2 @@
-# COMSOL_time_to_frequency_fft_distributed_bragg_reflection
+# COMSOL_electric_motor_noise_pmsm_geom_sequence
 COMSOL_time_to_frequency_fft_distributed_bragg_reflection
